@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotics | Banabana & Balmes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --nude-bg: #f5ebe0;
+            --nude-card: rgba(231, 212, 194, 0.7); /* Transparent nude */
+            --nude-dark: #af9c8d;
+            --text-main: #4a3f35;
+            --accent: #8e7d6f;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-main);
+            min-height: 100vh;
+            /* Background Robot Image - Visible through transparency */
+            background: linear-gradient(rgba(245, 235, 224, 0.6), rgba(245, 235, 224, 0.6)), 
+                        url('https://images.unsplash.com/photo-1589254065878-42c9da997008?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 40px 20px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--nude-dark);
+        }
+
+        .container {
+            max-width: 900px;
+            width: 90%;
+            padding-bottom: 50px;
+        }
+
+        section {
+            background: var(--nude-card);
+            backdrop-filter: blur(15px); /* Modern Glassmorphism effect */
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            color: var(--accent);
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+
+        p, li {
+            font-weight: 400;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: var(--nude-dark);
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card-small {
+            background: rgba(255, 255, 255, 0.3);
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .laws-list {
+            list-style: none;
+        }
+
+        .laws-list li {
+            background: rgba(255, 255, 255, 0.4);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border-left: 5px solid var(--accent);
+        }
+
+        footer {
+            width: 100%;
+            background: rgba(74, 63, 53, 0.9);
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+            margin-top: auto;
+        }
+
+        .names {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .source {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.5rem; }
+            section { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <i class="fa-solid fa-robot fa-3x" style="color: var(--nude-dark); margin-bottom: 10px;"></i>
+        <h1>The Essence of Robotics</h1>
+    </header>
+
+    <div class="container">
+        
+        <section>
+            <h2><i class="fa-solid fa-language"></i> Definition</h2>
+            <p>The term <span class="highlight">Robot</span> originated from the Czech word <span class="highlight">"robota,"</span> which literally translates to <span class="highlight">"forced labor."</span></p>
+            <p>Technically, it is defined as an <strong>actuated mechanism</strong> programmable in two or more axes with a degree of autonomy, moving within its environment to perform intended tasks.</p>
+            <img src="c:\Users\Administrator\Downloads\282ee4b1-410f-48fc-b0c1-462e84136615(1).jpg" alt="Description of image">
+        </section>
+
+        <section>
+            <h2><i class="fa-solid fa-microchip"></i> Categorizing Robots</h2>
+            <div class="grid-container">
+                <div class="card-small">
+                    <h3 class="highlight"><i class="fa-solid fa-screwdriver-wrench"></i> Service Robot</h3>
+                    <p>Performs useful tasks for humans and equipment. (e.g., Robot valets, factory robots).</p>
+                </div>
+                <div class="card-small">
+                    <h3 class="highlight"><i class="fa-solid fa-wheelchair"></i> Personal Service</h3>
+                    <p>Used for non-commercial tasks by ordinary people. (e.g., Automated wheelchairs).</p>
+                </div>
+                <div class="card-small">
+                    <h3 class="highlight"><i class="fa-solid fa-hospital"></i> Professional Service</h3>
+                    <p>Utilized for professional or commercial tasks. (e.g., Surgery robots).</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="grid-container">
+                <div>
+                    <h2><i class="fa-solid fa-arrow-trend-up"></i> Benefits</h2>
+                    <ul>
+                        <li>Eases human workload</li>
+                        <li>High repetitive accuracy</li>
+                        <li>Lower production costs</li>
+                        <li>Increased production speed</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2><i class="fa-solid fa-triangle-exclamation"></i> Detriments</h2>
+                    <ul>
+                        <li><strong>AI Sentiency:</strong> The ethical dilemma of robots developing emotions.</li>
+                        <li><strong>Unemployment:</strong> Risk of robots displacing human labor.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2><i class="fa-solid fa-scale-balanced"></i> Asimov's Three Laws</h2>
+            <ul class="laws-list">
+                <li><strong>First Law:</strong> A robot may not injure a human being or, through inaction, allow a human being to come to harm.</li>
+                <li><strong>Second Law:</strong> A robot must obey orders given it by human beings except where such orders conflict with the First Law.</li>
+                <li><strong>Third Law:</strong> A robot must protect its own existence as long as such protection does not conflict with the First or Second Laws.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <div class="names">Banabana, Lindsay M. & Balmes, Zyren Jennia B.</div>
+        <div class="source">Reference: Isaac Asimov's Laws of Robotics & General Engineering Definitions</div>
+    </footer>
+
+</body>
+</html>
